@@ -1,16 +1,59 @@
-# React + Vite
+# PORTFOLIO — Project Showcase Platform
+A web application for a creative agency to display and manage their past and present projects.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Features
+- Browse projects on the home page
+- View project details on a separate page
+- Search projects by title
+- Add new projects using a form
+- Delete projects from the list
 
-Currently, two official plugins are available:
+## Technologies
+- React
+- React Router DOM
+- JavaScript 
+- CSS
+- JSON Server
+- Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Setup
+1. Clone the repository:
+```bash
+   git clone <repo-url>
+```
+2. Navigate inside the repository:
+```bash
+   cd portfolio-platform
+```
 
-## React Compiler
+3. Install dependencies:
+```bash
+   npm install
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+4. Install JSON Server globally (if not already installed):
+```bash
+   npm install -g json-server
+```
 
-## Expanding the ESLint configuration
+## How To Run
+You need two terminals open at the same time.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Terminal 1**
+- Start the JSON Server:
+```bash
+    npx json-server --watch db.json --port 3000
+```
+
+**Terminal 2**
+- Start the React app:
+```bash
+    npm run dev
+```
+
+Then open your browser at `http://localhost:5173`.
+
+## Future Improvements
+- Edit existing projects
+- Image upload instead of using URLs
+- Page animations
